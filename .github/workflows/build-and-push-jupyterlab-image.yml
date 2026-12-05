@@ -1,0 +1,16 @@
+name: Model container smoke test
+on:
+  push:
+    paths: ['containers/**', 'src/**', 'examples/**', 'pyproject.toml', '.dockerignore', '.github/workflows/build-and-push-jupyterlab-image.yml']
+  pull_request:
+    paths: ['containers/**', 'src/**', 'examples/**', 'pyproject.toml', '.dockerignore', '.github/workflows/build-and-push-jupyterlab-image.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  container:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build -f containers/model/Dockerfile -t burnament-model:test .
+      - run: docker run --rm burnament-model:test

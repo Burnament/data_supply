@@ -1,0 +1,146 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$"
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "replicate": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "git_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "container_image": {
+      "type": "string",
+      "pattern": "^.+@sha256:[a-f0-9]{64}$"
+    },
+    "measurement_crs": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "authority": {
+          "const": "EPSG"
+        },
+        "code": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "units": {
+          "const": "metre"
+        },
+        "kind": {
+          "const": "projected"
+        }
+      },
+      "required": [
+        "authority",
+        "code",
+        "units",
+        "kind"
+      ]
+    },
+    "parameters": {
+      "type": "object"
+    },
+    "execution": {
+      "type": "object",
+      "required": [
+        "engine",
+        "hardware"
+      ],
+      "properties": {
+        "engine": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hardware": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uri": {
+            "type": "string",
+            "format": "uri"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "format": {
+            "type": "string",
+            "minLength": 1
+          },
+          "license": {
+            "type": "string",
+            "minLength": 1
+          },
+          "citation": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "id",
+          "uri",
+          "sha256",
+          "format",
+          "license",
+          "citation"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "run_id",
+    "model_id",
+    "scenario_id",
+    "replicate",
+    "seed",
+    "created_at",
+    "git_commit",
+    "container_image",
+    "measurement_crs",
+    "parameters",
+    "execution",
+    "inputs"
+  ],
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:burnament:run:1.0.0",
+  "title": "Burnament run manifest"
+}

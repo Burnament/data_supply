@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:burnament:request:1.0.0",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "request_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$"
+    },
+    "campaign_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9_.-]*$"
+    },
+    "model_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "scenario_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_repository": {
+      "type": "string",
+      "pattern": "^Burnament/[A-Za-z0-9_.-]+$"
+    },
+    "target_ref": {
+      "type": "string",
+      "minLength": 1
+    },
+    "target_commit": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "action": {
+      "const": "normalize"
+    },
+    "purpose": {
+      "enum": [
+        "integration-test",
+        "historical-review",
+        "tournament"
+      ]
+    },
+    "manifest_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "perimeters_path": {
+      "type": "string",
+      "minLength": 1
+    },
+    "snapshot_times_s": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "number",
+        "minimum": 0
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "request_id",
+    "campaign_id",
+    "run_id",
+    "model_id",
+    "scenario_id",
+    "target_repository",
+    "target_ref",
+    "target_commit",
+    "action",
+    "purpose",
+    "manifest_path",
+    "perimeters_path",
+    "snapshot_times_s"
+  ]
+}

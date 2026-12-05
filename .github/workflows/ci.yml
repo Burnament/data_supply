@@ -1,0 +1,27 @@
+name: Contract, tests and documentation
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: ['3.11', '3.12', '3.13']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install -e '.[dev,elmfire]'
+      - run: pytest --cov-report=xml
+      - run: firebench normalize examples/run.json examples/perimeters.geojson results/ci-smoke
+      - run: mkdocs build --strict
+      - uses: actions/upload-artifact@v7
+        if: failure()
+        with:
+          name: diagnostics-${{ matrix.python }}
+          path: coverage.xml

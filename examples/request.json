@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0.0",
+  "request_id": "smoke-001",
+  "campaign_id": "integration-smoke",
+  "run_id": "synthetic-001",
+  "model_id": "synthetic",
+  "scenario_id": "square-growth",
+  "target_repository": "Burnament/elmfire",
+  "target_ref": "main",
+  "target_commit": "0000000000000000000000000000000000000000",
+  "action": "normalize",
+  "purpose": "integration-test",
+  "manifest_path": "examples/run.json",
+  "perimeters_path": "examples/perimeters.geojson",
+  "snapshot_times_s": [
+    0,
+    60,
+    120
+  ]
+}

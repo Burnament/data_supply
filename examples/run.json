@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "synthetic-001",
+  "model_id": "synthetic",
+  "scenario_id": "square-growth",
+  "replicate": 0,
+  "seed": 42,
+  "created_at": "2026-01-01T00:00:00Z",
+  "git_commit": "0000000000000000000000000000000000000000",
+  "container_image": "example.invalid/synthetic@sha256:0000000000000000000000000000000000000000000000000000000000000000",
+  "measurement_crs": {
+    "authority": "EPSG",
+    "code": 32613,
+    "units": "metre",
+    "kind": "projected"
+  },
+  "parameters": {
+    "description": "Synthetic square snapshots; not a fire prediction"
+  },
+  "execution": {
+    "engine": "fixture",
+    "hardware": "none"
+  },
+  "inputs": [
+    {
+      "id": "synthetic",
+      "uri": "urn:burnament:synthetic:square-growth",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "format": "procedural fixture",
+      "license": "CC0-1.0",
+      "citation": "Burnament synthetic test fixture; placeholder hashes are not production provenance"
+    }
+  ]
+}

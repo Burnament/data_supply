@@ -1,0 +1,29 @@
+# Changelog
+
+## 0.1.0 — 2026-12-04
+
+- Recast the OASIS documentation starter as a generic Burnament model repository template.
+- Add the versioned run manifest, shared CSV table and model adapter boundary.
+- Add projected polygon validation, metric calculation, immutable output bundles and synthetic fixtures.
+- Separate package code, website, local data/results, container and cloud guidance.
+- Add contract/CLI tests with a coverage floor, matrix CI, container smoke tests and grouped dependency updates.
+- Replace unrelated-history template merges and missing JupyterLab Docker build with safe template guidance and a real container check.
+- Document incomplete integrations: actual engines, streaming adapters, cloud provisioning,
+  lake publication, exact environment locking and scientific QA remain model/organization work.
+- Keep the established MkDocs/GitHub Pages delivery path. Use an editorial visual direction
+  pending an authoritative Impact Media Lab brand reference.
+- Local validation: 20 tests passed with 97% shared-tool coverage; strict MkDocs build,
+  example normalization, Docker build and both container CLI smoke commands passed.
+  Browser checks confirmed navigation and no horizontal overflow at desktop/mobile sizes.
+
+## Administration integration — 2026-12-04
+
+- Establish the separate administration repository as the shared contract and experiment authority.
+- Add versioned normalize requests, pinned worker identity, receipts, named result artifacts
+  and independent admin verification of geometry/metrics and request cadence.
+- Add a historical ELMFIRE arrival raster importer with explicit units, affine/CRS handling,
+  source/sidecar hashes and domain-boundary flags; no simulator execution or archive copying.
+- Preserve the proposal repository as historical evidence; document OneDrive read timeouts
+  blocking verification of actual legacy rasters and their original metadata.
+- Extend shared tests to 47 cases, with 96% coverage, including request/return rejection and
+  a known raster fixture. No remote dispatch, cloud provision or repository push performed.

@@ -1,0 +1,59 @@
+name: Tournament worker
+run-name: burnament-${{ inputs.correlation_id }}
+on:
+  workflow_dispatch:
+    inputs:
+      request_json:
+        description: Validated admin request JSON (no shell commands)
+        required: true
+      correlation_id:
+        description: Unique admin transport attempt identifier
+        required: true
+permissions:
+  contents: read
+jobs:
+  execute:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Reject a moved worker ref before dependency installation
+        env:
+          REQUEST_JSON: ${{ inputs.request_json }}
+          WORKER_REPOSITORY: ${{ github.repository }}
+          WORKER_COMMIT: ${{ github.sha }}
+        run: |
+          python3 - <<'PYCODE'
+          import json, os
+          request = json.loads(os.environ['REQUEST_JSON'])
+          if (request['target_repository'] != os.environ['WORKER_REPOSITORY']
+                  or request['target_commit'] != os.environ['WORKER_COMMIT']):
+              raise ValueError('Worker repository/ref differs from reviewed request')
+          PYCODE
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.12'
+      - run: python -m pip install .
+      - name: Execute the pinned request
+        env:
+          REQUEST_JSON: ${{ inputs.request_json }}
+          WORKER_REPOSITORY: ${{ github.repository }}
+          WORKER_COMMIT: ${{ github.sha }}
+          CORRELATION: ${{ inputs.correlation_id }}
+        run: |
+          python - <<'PY'
+          import json, os, re
+          from firebench.exchange import execute
+          if not re.fullmatch(r'[A-Za-z0-9_.-]{1,100}', os.environ['CORRELATION']):
+              raise ValueError('Invalid transport correlation ID')
+          execute(json.loads(os.environ['REQUEST_JSON']), '.', 'results/return',
+                  os.environ['WORKER_REPOSITORY'], os.environ['WORKER_COMMIT'])
+          PY
+      - uses: actions/upload-artifact@v7
+        with:
+          name: burnament-${{ inputs.correlation_id }}
+          path: results/return/
+          if-no-files-found: error
+          retention-days: 30

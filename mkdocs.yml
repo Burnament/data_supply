@@ -1,0 +1,28 @@
+site_name: Burnament
+site_description: Reproducible fire models, shared perimeter evidence.
+nav:
+  - Overview: index.md
+  - Get started: getting-started.md
+  - Shared contract: contract.md
+  - Examples & QA: examples.md
+  - Coordination: coordination.md
+  - Import ELMFIRE: elmfire-import.md
+  - Operations: operations.md
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+  palette:
+    primary: custom
+    accent: deep orange
+  font: false
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.superfences
+extra_css:
+  - stylesheets/extra.css
+plugins:
+  - search

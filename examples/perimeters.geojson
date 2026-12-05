@@ -1,0 +1,110 @@
+{
+  "type": "FeatureCollection",
+  "coordinate_reference_system": {
+    "authority": "EPSG",
+    "code": 32613,
+    "units": "metre",
+    "kind": "projected"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "time_s": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              500000,
+              4400000
+            ],
+            [
+              500100,
+              4400000
+            ],
+            [
+              500100,
+              4400100
+            ],
+            [
+              500000,
+              4400100
+            ],
+            [
+              500000,
+              4400000
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_s": 60
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              500000,
+              4400000
+            ],
+            [
+              500200,
+              4400000
+            ],
+            [
+              500200,
+              4400200
+            ],
+            [
+              500000,
+              4400200
+            ],
+            [
+              500000,
+              4400000
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "time_s": 120
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              500000,
+              4400000
+            ],
+            [
+              500300,
+              4400000
+            ],
+            [
+              500300,
+              4400300
+            ],
+            [
+              500000,
+              4400300
+            ],
+            [
+              500000,
+              4400000
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

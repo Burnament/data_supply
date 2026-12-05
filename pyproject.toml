@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "burnament-contract"
+version = "0.1.0"
+description = "Shared run and perimeter contracts for the Burnament fire model tournament"
+requires-python = ">=3.11"
+dependencies = ["jsonschema[format-nongpl]>=4.23,<5", "shapely>=2.0,<3", "pyproj>=3.6,<4"]
+
+[project.optional-dependencies]
+elmfire = ["rasterio>=1.4,<2"]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "mkdocs>=1.6,<2", "mkdocs-material>=9.5,<10"]
+
+[project.scripts]
+firebench = "firebench.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+firebench = ["schemas/*.json"]
+
+[tool.pytest.ini_options]
+addopts = "--cov=firebench --cov=elmfire_adapter --cov-report=term-missing --cov-fail-under=90"
+testpaths = ["tests"]
