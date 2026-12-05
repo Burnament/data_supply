@@ -5,3 +5,11 @@ results
 data
 __pycache__
 .pytest_cache
+
+# Local engine caches and generated review artifacts are never build inputs.
+.local
+.playwright-mcp
+.coverage
+htmlcov
+dist
+build

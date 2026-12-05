@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0.0",
+  "ruleset_id": "burnament-tournament-v1",
+  "rules_sha256": "d0cc23e79e526d66a25f71a94ec6e2482370d86592c2434dfb9e741d543dc8ef",
+  "status": "proposed",
+  "source_repository": "Burnament/administration-",
+  "source_path": "src/burnament_admin/tournament-rules.json",
+  "rulebook": "https://burnament.github.io/administration-/tournament-rules/",
+  "source_url": "https://github.com/Burnament/administration-/blob/main/docs/tournament-rules.md",
+  "rulebook_source_sha256": "21f9ade71a254f79164808167f8e7afd3f63b9ce6ae53b0f7ec9c95138cc8ba7",
+  "local_copy_sha256": "1fd6c87a901c4fa4091c3fd2a1fbdfc0be0a7de693a815e8c858b665a8fa0b9e"
+}

@@ -31,3 +31,11 @@
   blocking verification of actual legacy rasters and their original metadata.
 - Extend shared tests to 47 cases, with 96% coverage, including request/return rejection and
   a known raster fixture. No remote dispatch, cloud provision or repository push performed.
+
+## 2026-12-05 — Arena goals and offline rules
+
+- Linked the community-facing benchmark goals and added/synchronized the full generated offline rulebook with content digests. Rules and rights remain under review.
+
+## 2026-12-05 — Organization cleanup
+
+Matched all 17 organization repositories to the role registry; applied scoped workflow/role cleanup, native-cache context exclusions, unused site-payload exclusions and ownership/status documentation corrections. Preserved source history, contract snapshots, offline rules and scientific artifacts. Model workers now delegate centrally; data supply no longer has a model executor. PR/manual CI and main Pages divide quality work; hosted rollout remains pending.

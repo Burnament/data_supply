@@ -3,6 +3,8 @@ site_description: Streaming-first common inputs and reference data for Burnament
 site_url: https://burnament.github.io/data_supply/
 repo_url: https://github.com/Burnament/data_supply
 nav:
+  - Tournament rules: tournament-rules.md
+  - Benchmark goals: benchmark-goals.md
   - Data commons: index.md
   - Required data: requirements.md
   - Sources and rights: sources.md
@@ -33,3 +35,9 @@ extra_css:
   - stylesheets/extra.css
 plugins:
   - search
+
+# Keep inherited concept/brand artwork in Git history, out of current site payloads.
+exclude_docs: |
+  assets/hero.jpg
+  assets/esiil_content/
+  assets/README.md

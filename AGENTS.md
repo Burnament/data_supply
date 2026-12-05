@@ -68,3 +68,6 @@
 - Do not infer data redistribution permission from a public code repository or an existing local archive.
 - Append sanitized substantive work to PROMPT_LOG.jsonl following docs/agents.md. Mark validation, scientific limits and human review accurately.
 - No model worker dispatch, native simulator, cloud mirror or public data API is implied by inherited template tooling.
+
+## Benchmark discovery
+- Read `docs/benchmark-goals.md`, `docs/tournament-rules.md` and `config/tournament-rules.json` for the common arena, rights/accounting requirements and official rules. Data availability is not a rights approval or permission to leak observations into predictive inputs.
