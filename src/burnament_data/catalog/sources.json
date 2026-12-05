@@ -1,0 +1,86 @@
+{
+  "schema_version": "1.0.0",
+  "policy": {
+    "default_access": "bounded-read-only",
+    "bulk_downloads": false,
+    "publication": "separate source-specific rights review required"
+  },
+  "sources": [
+    {
+      "id": "fire-vase",
+      "role": "comparison-labels",
+      "format": "parquet",
+      "adapter": "vase",
+      "status": "local-and-remote-reads-verified",
+      "root_env": "BURNAMENT_FIRE_VASE_LAKE",
+      "assets": {
+        "slices": {
+          "relative_path": "files/scratch/fire_vase_run_full/tables/vase_slices.parquet",
+          "declared_sha256": "40ccca537301e408d74b072e9079edc8fb97b47c6e27a11e579786d52406f066",
+          "declared_size_bytes": 38403514,
+          "verification": "upstream-manifest-declared; not rehashed"
+        },
+        "catalog": {
+          "relative_path": "files/scratch/fire_vase_run_full/tables/fire_catalog.parquet",
+          "declared_sha256": "ea444fbab119d17e468dc52ec35f6135d77e78902a042f8a902346db64cb40fb",
+          "declared_size_bytes": 22709288,
+          "verification": "upstream-manifest-declared; not rehashed"
+        }
+      },
+      "source": "https://github.com/CU-ESIIL/fire_vase",
+      "version": "fire-vase-data-lake-v0.1",
+      "license": "upstream-data-rights-unresolved",
+      "citation": "Fire VASE source release and original FIRED citations; record exact methods generation.",
+      "notes": "Archive is not automatically the latest v2 release. Comparison only; final-normalized traits must not enter predictive inputs.",
+      "remote_base": "https://data.cyverse.org/dav-anon/iplant/home/shared/esiil/Fire_Vase/fire-vase-data-lake-v0.1"
+    },
+    {
+      "id": "fired-daily",
+      "role": "reference-labels",
+      "format": "gpkg",
+      "adapter": "fired",
+      "status": "local-read-verified; remote-gpkg-query-unavailable",
+      "root_env": "BURNAMENT_FIRE_VASE_LAKE",
+      "assets": {
+        "daily": {
+          "relative_path": "files/artifacts/fire-vase-gridmet-real/fired-cache/fired_conus-ak_daily_nov2001-march2021.gpkg",
+          "declared_sha256": "added786e5741f835c4277b38478f446c1bb7269596998ad2ddda482cb59bf62",
+          "declared_size_bytes": 575012864,
+          "verification": "upstream-manifest-declared; not rehashed"
+        }
+      },
+      "source": "https://scholar.colorado.edu/concern/datasets/d504rm74m",
+      "version": "existing-cache-nov2001-march2021-name-only",
+      "license": "exact-asset-license-unverified",
+      "citation": "Balch et al. (2020), Remote Sensing 12, 3498. https://doi.org/10.3390/rs12213498",
+      "notes": "Daily increments, not automatically cumulative perimeters. Dates must be inspected; filename is not verified coverage. Local read only; no ZIP fallback or redistribution."
+    },
+    {
+      "id": "3dep",
+      "role": "model-input",
+      "format": "COG",
+      "adapter": "terrain",
+      "status": "bounded-live-read-verified",
+      "endpoint": "https://planetarycomputer.microsoft.com/api/stac/v1",
+      "collection": "3dep-seamless",
+      "source": "https://www.usgs.gov/3d-elevation-program/",
+      "version": "STAC item identity required per request",
+      "license": "PDDL-1.0 (host collection)",
+      "citation": "USGS 3D Elevation Program; retain asset metadata and hosting attribution.",
+      "notes": "Bounded STAC search then bounded raster windows. Sign ephemeral Azure access in memory if required; never store signed URLs."
+    },
+    {
+      "id": "gridmet",
+      "role": "model-input",
+      "format": "OPeNDAP/NetCDF",
+      "adapter": "weather",
+      "status": "bounded-live-read-verified",
+      "endpoint": "https://thredds.northwestknowledge.net/thredds/dodsC/MET",
+      "source": "https://www.climatologylab.org/gridmet.html",
+      "version": "variable/year and retrieval identity required",
+      "license": "provider-copyright-waiver",
+      "citation": "Abatzoglou (2013), International Journal of Climatology 33:121\u2013131. https://doi.org/10.1002/joc.3413",
+      "notes": "Daily climate context, not subdaily winds or 3D atmospheric boundaries. Nominal day uses Mountain Standard Time. No annual NetCDF download fallback."
+    }
+  ]
+}

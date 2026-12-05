@@ -1,0 +1,10 @@
+{
+  "schema_version": "1.0.0",
+  "release_id": "fire-vase-data-lake-v0.1",
+  "manifest_sha256": "b02684aeb54d3e2fcaae03fa9eeed66114c73dcd6e86138ec7af2547d860953e",
+  "file_manifest_sha256": "5cc46c150186748f2d7abce4235dfdd039735f47eaa8a852942edb7936d15fc8",
+  "source_repository": "CU-ESIIL/fire_vase",
+  "data_copy_performed": false,
+  "whole_asset_hashes_verified": false,
+  "public_release_rights": "unresolved"
+}

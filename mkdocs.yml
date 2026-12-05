@@ -1,7 +1,14 @@
-site_name: Burnament
-site_description: Reproducible fire models, shared perimeter evidence.
+site_name: Burnament data commons
+site_description: Streaming-first common inputs and reference data for Burnament.
+site_url: https://burnament.github.io/data_supply/
+repo_url: https://github.com/Burnament/data_supply
 nav:
-  - Overview: index.md
+  - Data commons: index.md
+  - Required data: requirements.md
+  - Sources and rights: sources.md
+  - Streaming access: streams.md
+  - Model integration: integration.md
+  - Agents: agents.md
   - Get started: getting-started.md
   - Shared contract: contract.md
   - Examples & QA: examples.md

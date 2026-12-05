@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05 — Shared data commons
+
+- Established canonical source/requirements catalogs, twelve-model inventory, Fire VASE range/Parquet reads, read-only FIRED cumulative reference extraction, terrain COG windows and lazy weather subsets. Added source/subset provenance, tests, agent readiness and admin-owned CI/Pages callers. No bulk source data or public redistribution approval is asserted.
+
 ## 0.1.0 — 2026-12-04
 
 - Recast the OASIS documentation starter as a generic Burnament model repository template.

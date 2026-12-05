@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "raw_data_persisted": false,
+  "public_release_approved": false,
+  "checks": [
+    {
+      "check": "vase-local",
+      "status": "passed",
+      "rows": 2,
+      "subset_sha256": "5cbcead091bc2d8aeb529ae46bbb4139c4296d939c194489f4defc986345fa93",
+      "transferred_bytes": null,
+      "source_bytes": null
+    },
+    {
+      "check": "vase-remote",
+      "status": "passed",
+      "rows": 2,
+      "subset_sha256": "5cbcead091bc2d8aeb529ae46bbb4139c4296d939c194489f4defc986345fa93",
+      "transferred_bytes": 3935673,
+      "source_bytes": 38403514
+    },
+    {
+      "check": "fired-local",
+      "status": "passed",
+      "snapshots": 2,
+      "subset_sha256": "d5c22ba6a2a2b27abaaf3a50449269a0bbf359b5533521e1d874ce3f1f7c1424"
+    },
+    {
+      "check": "terrain-live",
+      "status": "failed",
+      "error": "Request crosses the selected tile boundary; select matching tiles explicitly"
+    },
+    {
+      "check": "gridmet-live",
+      "status": "passed",
+      "sizes": {
+        "day": 1,
+        "lat": 5,
+        "lon": 5,
+        "crs": 1
+      }
+    }
+  ]
+}

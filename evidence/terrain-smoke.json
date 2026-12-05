@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0.0",
+  "check": "terrain-live",
+  "bbox": [
+    -105.31,
+    40.01,
+    -105.3,
+    40.02
+  ],
+  "raw_data_persisted": false,
+  "attempts": [
+    {
+      "status": "passed",
+      "shape": [
+        108,
+        108
+      ],
+      "item_id": "n41w106-13",
+      "subset_sha256": "6195488c195d1696cf8856921685a94a74d101184682c4e3d3a3b36af325c560"
+    }
+  ]
+}

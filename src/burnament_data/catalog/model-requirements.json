@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0.0",
+  "status": "curation-plan-not-ingested-data",
+  "common": ["event-registry", "terrain", "ignition", "weather", "moisture", "observation-sequences", "measurement-protocol", "provenance"],
+  "model_additions": {
+    "elmfire": ["surface-fuels", "canopy", "spread-settings"],
+    "farsite": ["surface-fuels", "canopy", "burn-periods", "spread-settings"],
+    "flammap-mtt": ["surface-fuels", "canopy", "constant-forcing", "spread-settings"],
+    "wise": ["fbp-fuels", "weather-streams", "prior-burn-masks", "spread-settings"],
+    "spark": ["regional-fuels", "spread-equations", "spread-settings"],
+    "phoenix-rapidfire": ["regional-fuels", "fire-history", "suppression", "assets", "spread-settings"],
+    "cell2fire": ["fbp-fuels", "cell-landscape", "weather-streams", "spread-settings"],
+    "wrf-sfire": ["surface-fuels", "atmospheric-3d", "land-surface", "nested-grids", "coupling-settings"],
+    "cawfe": ["surface-fuels", "atmospheric-3d", "land-surface", "nested-grids", "coupling-settings"],
+    "quic-fire": ["fuel-3d", "wind-profiles", "ignition-sequence", "consumption-definition"],
+    "firetec": ["fuel-3d", "fuel-thermal", "atmospheric-3d", "ignition-sequence", "consumption-definition"],
+    "wfds": ["fuel-3d", "fuel-thermal", "wind-profiles", "mesh-boundaries", "ignition-sequence", "consumption-definition"]
+  }
+}

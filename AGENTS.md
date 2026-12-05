@@ -57,3 +57,14 @@
 
 ## Decision Logging
 - Reflect meaningful structural, architectural, documentation, data-source, or design decisions in changelog, dev log, roadmap, or equivalent history files when appropriate.
+
+
+## Burnament data commons role
+- Own the canonical source catalog, model data requirements, read-only streaming adapters and subset provenance.
+- Administration orchestrates; models own native transformations; analytics evaluates; public_dashboard presents.
+- Prefer bounded remote range reads and existing read-only mounts. Never silently download a ZIP, annual raster or whole lake.
+- Keep model-input features separate from comparison/reference labels. Do not supply future footprints or completed-fire normalization to prefix forecasts.
+- Record source version, requested support, units, access status, rights/citation and consumed-subset identity. Distinguish declared source hashes from independently verified hashes.
+- Do not infer data redistribution permission from a public code repository or an existing local archive.
+- Append sanitized substantive work to PROMPT_LOG.jsonl following docs/agents.md. Mark validation, scientific limits and human review accurately.
+- No model worker dispatch, native simulator, cloud mirror or public data API is implied by inherited template tooling.

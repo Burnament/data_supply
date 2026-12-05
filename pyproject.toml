@@ -3,25 +3,28 @@ requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "burnament-contract"
+name = "burnament-data-supply"
 version = "0.1.0"
-description = "Shared run and perimeter contracts for the Burnament fire model tournament"
+description = "Streaming-first shared data commons for Burnament models and evaluation"
 requires-python = ">=3.11"
 dependencies = ["jsonschema[format-nongpl]>=4.23,<5", "shapely>=2.0,<3", "pyproj>=3.6,<4"]
 
 [project.optional-dependencies]
+streams = ["pyarrow>=18,<24", "xarray>=2024.10", "dask[array]>=2024.10", "pydap>=3.5,<4", "planetary-computer>=1,<2", "rasterio>=1.4,<2"]
 elmfire = ["rasterio>=1.4,<2"]
-dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "mkdocs>=1.6,<2", "mkdocs-material>=9.5,<10"]
+dev = ["pytest>=8,<10", "pytest-cov>=6,<8", "mkdocs>=1.6,<2", "mkdocs-material>=9.5,<10", "pyarrow>=18,<24", "xarray>=2024.10", "dask[array]>=2024.10", "pydap>=3.5,<4", "planetary-computer>=1,<2", "rasterio>=1.4,<2"]
 
 [project.scripts]
+burnament-data = "burnament_data.cli:main"
 firebench = "firebench.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
 
 [tool.setuptools.package-data]
+burnament_data = ["catalog/*.json"]
 firebench = ["schemas/*.json"]
 
 [tool.pytest.ini_options]
-addopts = "--cov=firebench --cov=elmfire_adapter --cov-report=term-missing --cov-fail-under=90"
+addopts = "--cov=burnament_data --cov=firebench --cov=elmfire_adapter --cov-report=term-missing --cov-fail-under=90"
 testpaths = ["tests"]

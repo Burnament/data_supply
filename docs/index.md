@@ -1,54 +1,29 @@
-<div class="eyebrow">BURNAMENT / MODEL REPOSITORY TEMPLATE</div>
+# A common source for model data
 
-# Different fire models.<br>Shared evidence.
+One catalog and a consistent, bounded access layer for Burnament's modeling and
+comparison repositories. Prefer provider-hosted COG/OPeNDAP reads and existing
+read-only lake mounts over separate downloads by every model.
 
-Compare how simulated fires grow, one perimeter at a time. This repository connects
-model-specific computation to a common record of inputs, geometry and reproducibility.
+| Responsibility | Owner |
+| --- | --- |
+| Sources, requirements, read adapters and subset provenance | data_supply |
+| Scenario approval, dispatch, acceptance and shared CI/CD | administration- |
+| Native fuel conversions, grids and engine inputs | Each model repository |
+| Reference comparison, statistical methods and uncertainty | analytics |
+| Public interpretation and scoreboards | public_dashboard |
 
-[Run the example](getting-started.md){ .md-button .md-button--primary }
-[Read the contract](contract.md){ .md-button }
+Start with [the required inputs](requirements.md), [registered sources](sources.md)
+and [streaming interfaces](streams.md). Source registration is not scientific approval
+or permission to redistribute data. Existing observations can be used locally for the
+requested comparison; public release rights remain separate.
 
-!!! info "Template status · synthetic demonstration"
-    No fire simulator or real observations are bundled. Example polygons demonstrate
-    the pipeline; they do not measure model skill. Cloud execution and lake uploads
-    require configuration in each model repository.
+## Implemented access paths
 
-## From inputs to comparison
+- Single-event Fire VASE Parquet reads, using projected columns and bounded batches.
+- Read-only FIRED GeoPackage selection and explicit daily-increment accumulation.
+- Bounded 3DEP STAC discovery and native-resolution COG window reads.
+- Lazy, bounded gridMET OPeNDAP subsets with no annual-file download fallback.
 
-<div class="grid cards" markdown>
-
-- **Discover & record**
-
-    Stream or subset input assets. Preserve sources, licenses, citations and exact checksums.
-
-- **Run & reproduce**
-
-    Capture parameters, seed, code commit, container digest and execution environment.
-
-- **Measure & inspect**
-
-    Validate polygon snapshots, calculate area and perimeter, and retain QA with each run.
-
-- **Connect & compare**
-
-    Publish immutable bundles to a shared lake. Join standardized rows across model repositories.
-
-</div>
-
-## A visible chain of evidence
-
-The demonstration grows a square from 100 to 300 metres on a side. Its area increases
-from 10,000 to 90,000 m² while its perimeter increases from 400 to 1,200 m.
-
-![Synthetic perimeter versus area: three square snapshots with increasing area and perimeter.](assets/perimeter-area.svg)
-
-[Inspect the example and QA](examples.md)
-
-## What every model contributes
-
-A model adapter supplies elapsed-time polygon snapshots in a declared projected CRS.
-The shared layer produces comparable metrics and a provenance-preserving bundle.
-The tournament analysis must also match scenario, observation time, resolution and
-measurement conventions before drawing conclusions.
-
-[Set up a model repository](getting-started.md) · [Data lake and operations](operations.md)
+The old lake is versioned `fire-vase-data-lake-v0.1`; it must not silently stand in
+for the latest corrected Fire VASE research generation. Reference geometry and
+comparison labels stay separate from predictive inputs. See [model integration](integration.md).
