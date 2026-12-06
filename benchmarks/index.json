@@ -1,0 +1,76 @@
+{
+  "schema_version": "1.0.0",
+  "role": "benchmark-data-discovery",
+  "benchmarks": [
+    {
+      "benchmark_id": "scaling-half",
+      "path": "benchmarks/scaling-half",
+      "candidates": "benchmarks/scaling-half/candidates.geojson",
+      "status": "curation-empty",
+      "source_ids": [
+        "fire-vase",
+        "fired-daily",
+        "3dep",
+        "gridmet"
+      ]
+    },
+    {
+      "benchmark_id": "scaling-two-thirds",
+      "path": "benchmarks/scaling-two-thirds",
+      "candidates": "benchmarks/scaling-two-thirds/candidates.geojson",
+      "status": "curation-empty",
+      "source_ids": [
+        "fire-vase",
+        "fired-daily",
+        "3dep",
+        "gridmet"
+      ]
+    },
+    {
+      "benchmark_id": "historical",
+      "path": "benchmarks/historical",
+      "candidates": "benchmarks/historical/candidates.geojson",
+      "status": "curation-empty",
+      "source_ids": [
+        "fired-daily",
+        "fire-vase",
+        "3dep",
+        "gridmet"
+      ]
+    },
+    {
+      "benchmark_id": "efficiency",
+      "path": "benchmarks/efficiency",
+      "candidates": "benchmarks/efficiency/candidates.geojson",
+      "status": "curation-empty",
+      "source_ids": [
+        "fired-daily",
+        "3dep",
+        "gridmet"
+      ]
+    },
+    {
+      "benchmark_id": "largest",
+      "path": "benchmarks/largest",
+      "candidates": "benchmarks/largest/candidates.geojson",
+      "status": "curation-empty",
+      "source_ids": [
+        "fired-daily",
+        "fire-vase",
+        "3dep",
+        "gridmet"
+      ]
+    },
+    {
+      "benchmark_id": "fastest",
+      "path": "benchmarks/fastest",
+      "candidates": "benchmarks/fastest/candidates.geojson",
+      "status": "curation-empty",
+      "source_ids": [
+        "fired-daily",
+        "3dep",
+        "gridmet"
+      ]
+    }
+  ]
+}

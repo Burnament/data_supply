@@ -42,7 +42,7 @@ def plan(source_id, *, event_id=None, bbox=None):
     s = source(source_id)
     if s['adapter'] in ('vase', 'fired') and not event_id:
         raise ValueError('A single source-native event ID is required')
-    if s['adapter'] in ('terrain', 'weather'):
+    if s['adapter'] in ('terrain', 'weather', 'landfire'):
         bbox_check(bbox or [])
     return dict(schema_version='1.0.0', source_id=source_id, adapter=s['adapter'],
                 event_id=str(event_id) if event_id is not None else None, bbox=bbox,
@@ -234,7 +234,7 @@ def open_weather(variable, start, end, bbox, *, max_cells=100000):
     import xarray as xr
     bbox_check(bbox)
     first, last = date.fromisoformat(start), date.fromisoformat(end)
-    allowed = {'vs','tmmx','tmmn','pr','rmin','rmax','fm100','fm1000','erc','bi','vpd','srad'}
+    allowed = {'vs','tmmx','tmmn','pr','rmin','rmax','fm100','fm1000','erc','bi','vpd','srad','th'}
     if variable not in allowed or first.year != last.year or not 0 <= (last-first).days <= 30 or not 1 <= max_cells <= 1000000:
         raise ValueError('Use an allowed variable, one year and at most 31 days with bounded cells')
     url = f'{source("gridmet")["endpoint"]}/{variable}/{variable}_{first.year}.nc'

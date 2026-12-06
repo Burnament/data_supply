@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-06 — Long-duration input manifest
+
+- Added a 60-day development event manifest with source/subset hashes, 61-day chunked weather support and a 90 km landscape assembled from bounded windows. Long native execution and approval remain pending.
+
+## 2026-12-06 — Historical FARSITE inputs
+
+- Registered numeric LANDFIRE 2016 fuel/canopy and 2020 topography windows with bounded access, receipts and tests. Enabled gridMET wind direction and documented a staged FIRED development event; rights, units and historical cutoffs remain review gates.
+
+## 2026-12-06 — Benchmark data workspaces
+
+- Added six benchmark curation folders, empty GeoJSON candidate collections, a shared candidate template and discovery registry. Documented streaming/provenance boundaries, missing fuel/local-weather sources and proposed transport/vector-quantile speed measurements; no geographic candidates or new scoring implementation claimed.
+
 ## 2026-12-05 — Shared data commons
 
 - Established canonical source/requirements catalogs, twelve-model inventory, Fire VASE range/Parquet reads, read-only FIRED cumulative reference extraction, terrain COG windows and lazy weather subsets. Added source/subset provenance, tests, agent readiness and admin-owned CI/Pages callers. No bulk source data or public redistribution approval is asserted.

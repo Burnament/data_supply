@@ -12,7 +12,7 @@ read-only lake mounts over separate downloads by every model.
 | Reference comparison, statistical methods and uncertainty | analytics |
 | Public interpretation and scoreboards | public_dashboard |
 
-Start with [the required inputs](requirements.md), [registered sources](sources.md)
+Start with [benchmark data workspaces](benchmarks.md), [the required inputs](requirements.md), [registered sources](sources.md)
 and [streaming interfaces](streams.md). Source registration is not scientific approval
 or permission to redistribute data. Existing observations can be used locally for the
 requested comparison; public release rights remain separate.

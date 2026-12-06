@@ -18,7 +18,9 @@ from burnament_data import cli
 
 def test_catalog_and_requirements():
     catalog = c.catalog()
-    assert len({s['id'] for s in catalog['sources']}) == 4
+    ids = {s['id'] for s in catalog['sources']}
+    assert len(ids) == len(catalog['sources'])
+    assert {'fire-vase', 'fired-daily', 'gridmet', '3dep', 'landfire-farsite-2016'} <= ids
     for m in ['elmfire','farsite','flammap-mtt','wise','spark','phoenix-rapidfire','cell2fire','wrf-sfire','cawfe','quic-fire','firetec','wfds']:
         assert 'terrain' in c.requirements(m)
     assert c.plan('fired-daily',event_id='123')['bulk_download'] is False

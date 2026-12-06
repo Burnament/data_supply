@@ -1,0 +1,27 @@
+{
+  "type": "Feature",
+  "id": "REPLACE_WITH_STABLE_ID",
+  "geometry": null,
+  "properties": {
+    "candidate_id": "REPLACE_WITH_STABLE_ID",
+    "benchmark_id": "largest",
+    "title": "REPLACE_WITH_SOURCED_REGION_NAME",
+    "status": "draft",
+    "role": "model-input-discovery",
+    "rationale": "REPLACE_WITH_EVIDENCE_BASED_REASON",
+    "features_of_interest": [],
+    "temporal_support": {
+      "start": null,
+      "end": null
+    },
+    "sources": [],
+    "missing_inputs": [],
+    "rights_status": "unreviewed",
+    "restrictions": [],
+    "review": {
+      "status": "pending",
+      "evidence_url": null
+    },
+    "subset_receipt": null
+  }
+}

@@ -1,0 +1,533 @@
+{
+  "schema_version": "1.0.0",
+  "event_id": "427976",
+  "scenario_id": "fired-427976-historical-development",
+  "status": "development-inputs-staged;not-approved",
+  "date_start": "2020-06-01",
+  "date_end": "2020-06-08",
+  "measurement_epsg": 32612,
+  "predictor_bbox_wgs84": [
+    -112.21811,
+    34.07362,
+    -112.01811,
+    34.27362
+  ],
+  "domain_selection": "0.2-degree fixed region centered on first observed geometry centroid; development only, not an independent ignition or hidden evaluation case.",
+  "reference": {
+    "source_id": "fired-daily",
+    "snapshots": 6,
+    "receipt": {
+      "schema_version": "1.0.0",
+      "source_id": "fired-daily",
+      "source_version": "existing-cache-nov2001-march2021-name-only",
+      "selection": {
+        "event_id": "427976",
+        "epsg": 32612,
+        "time_origin": "first observed calendar date; not physical ignition",
+        "operator": "union-daily-increments-v1",
+        "missing_dates": "retained as gaps"
+      },
+      "subset_sha256": "77f194e4fce429743e48cdbf4b4bfb2317fd4b359fc8eb9c1b635da3f815b110",
+      "source_hash_status": "manifest-declared; not independently rehashed",
+      "catalog_entry_sha256": "1dd5dfee52f4909de850b976741a2f9b92f4f096fbb75596c52edf5d55ab1253",
+      "license": "exact-asset-license-unverified",
+      "citation": "Balch et al. (2020), Remote Sensing 12, 3498. https://doi.org/10.3390/rs12213498",
+      "public_redistribution": "not-approved",
+      "whole_source_copied": false
+    },
+    "access": "registered read-only lake mount; no remote GPKG query or ZIP fallback"
+  },
+  "weather": {
+    "vs": {
+      "status": "staged-bounded-subset",
+      "sha256": "fd76ab35fb5943d6c359fdf6b50a902d1edc976494276190970ecab734091565",
+      "bytes": 4282,
+      "units": {
+        "wind_speed": "m/s"
+      },
+      "source_url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/vs/vs_2020.nc",
+      "sizes": {
+        "day": 8,
+        "lat": 4,
+        "lon": 4
+      }
+    },
+    "tmmx": {
+      "status": "staged-bounded-subset",
+      "sha256": "a4dac104b162d425b303aad54334bd3ddf3045fac87046cb148fe57fc63cb475",
+      "bytes": 3958,
+      "units": {
+        "air_temperature": "K"
+      },
+      "source_url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/tmmx/tmmx_2020.nc",
+      "sizes": {
+        "day": 8,
+        "lat": 4,
+        "lon": 4
+      }
+    },
+    "tmmn": {
+      "status": "staged-bounded-subset",
+      "sha256": "02dbe6d87ea119d7b47ca19c7b1cc2fd659f56d11be491d6a62ceeaf5f4d256d",
+      "bytes": 3958,
+      "units": {
+        "air_temperature": "K"
+      },
+      "source_url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/tmmn/tmmn_2020.nc",
+      "sizes": {
+        "day": 8,
+        "lat": 4,
+        "lon": 4
+      }
+    },
+    "rmin": {
+      "status": "staged-bounded-subset",
+      "sha256": "abcfb443ea405c50662966fab6330ba93d01e881d780e9545ba1c6461fb000c7",
+      "bytes": 4404,
+      "units": {
+        "relative_humidity": "%"
+      },
+      "source_url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/rmin/rmin_2020.nc",
+      "sizes": {
+        "day": 8,
+        "lat": 4,
+        "lon": 4
+      }
+    },
+    "rmax": {
+      "status": "staged-bounded-subset",
+      "sha256": "e3466baa203a39735e8b4ded50e8d3f1d01d88fbd2b519129dd9f6ae0d8a7abd",
+      "bytes": 4384,
+      "units": {
+        "relative_humidity": "%"
+      },
+      "source_url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/rmax/rmax_2020.nc",
+      "sizes": {
+        "day": 8,
+        "lat": 4,
+        "lon": 4
+      }
+    },
+    "pr": {
+      "status": "staged-bounded-subset",
+      "sha256": "1a05d144b7cd1eca273edf810a0f3b1d56d4628482a62b0f2f227aa8325faea4",
+      "bytes": 3706,
+      "units": {
+        "precipitation_amount": "mm"
+      },
+      "source_url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/pr/pr_2020.nc",
+      "sizes": {
+        "day": 8,
+        "lat": 4,
+        "lon": 4
+      }
+    },
+    "fm100": {
+      "status": "staged-bounded-subset",
+      "sha256": "3b9b549c7c60ca2edc7e8aa2862eeafefd911f5fe37a0dc5d0202439b87f7498",
+      "bytes": 4474,
+      "units": {
+        "dead_fuel_moisture_100hr": "Percent"
+      },
+      "source_url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/fm100/fm100_2020.nc",
+      "sizes": {
+        "day": 8,
+        "lat": 4,
+        "lon": 4
+      }
+    },
+    "th": {
+      "status": "staged-bounded-subset",
+      "sha256": "46254f71310c2be7e4023b57cba90585c069b1d4bbc78b10dfb6302c121717af",
+      "bytes": 3981,
+      "units": {
+        "wind_from_direction": "Degrees Clockwise from north"
+      },
+      "source_url": "https://thredds.northwestknowledge.net/thredds/dodsC/MET/th/th_2020.nc",
+      "sizes": {
+        "day": 8,
+        "lat": 4,
+        "lon": 4
+      }
+    }
+  },
+  "landscape": {
+    "source_id": "landfire-farsite-2016",
+    "bounds": [
+      387600,
+      3770760,
+      406290,
+      3793170
+    ],
+    "epsg": 32612,
+    "layers": {
+      "Elev": {
+        "schema_version": "1.0.0",
+        "source_id": "landfire-farsite-2016",
+        "source_version": "LF2016-fuels-and-canopy;LF2020-topography",
+        "layer": "Elev",
+        "url": "https://lfps.usgs.gov/arcgis/rest/services/Landfire_Topo/LF2020_Elev_CONUS/ImageServer/exportImage?f=image&bbox=387600%2C3770760%2C406290%2C3793170&bboxSR=32612&imageSR=32612&size=623%2C747&format=tiff&pixelType=S16&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+        "selection": {
+          "bounds": [
+            387600,
+            3770760,
+            406290,
+            3793170
+          ],
+          "epsg": 32612,
+          "resolution_m": 30
+        },
+        "subset_sha256": "80fcd2d828dc35701929d941f12d342b54dd037a61a24d9744ea1bb6d514f0cc",
+        "transferred_bytes": 984351,
+        "whole_source_copied": false,
+        "license": "asset-specific-terms-and-institutional-use-review-pending",
+        "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+        "public_redistribution": "not-approved",
+        "metadata": {
+          "crs": "EPSG:32612",
+          "transform": [
+            30.0,
+            0.0,
+            387600.0,
+            0.0,
+            -30.0,
+            3793170.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            747,
+            623
+          ],
+          "nodata": null
+        }
+      },
+      "SlpD": {
+        "schema_version": "1.0.0",
+        "source_id": "landfire-farsite-2016",
+        "source_version": "LF2016-fuels-and-canopy;LF2020-topography",
+        "layer": "SlpD",
+        "url": "https://lfps.usgs.gov/arcgis/rest/services/Landfire_Topo/LF2020_SlpD_CONUS/ImageServer/exportImage?f=image&bbox=387600%2C3770760%2C406290%2C3793170&bboxSR=32612&imageSR=32612&size=623%2C747&format=tiff&pixelType=S16&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+        "selection": {
+          "bounds": [
+            387600,
+            3770760,
+            406290,
+            3793170
+          ],
+          "epsg": 32612,
+          "resolution_m": 30
+        },
+        "subset_sha256": "fdf1529af92aa4116ad0a3e30079e5319fad257e35dd489afc945bd202380b81",
+        "transferred_bytes": 984351,
+        "whole_source_copied": false,
+        "license": "asset-specific-terms-and-institutional-use-review-pending",
+        "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+        "public_redistribution": "not-approved",
+        "metadata": {
+          "crs": "EPSG:32612",
+          "transform": [
+            30.0,
+            0.0,
+            387600.0,
+            0.0,
+            -30.0,
+            3793170.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            747,
+            623
+          ],
+          "nodata": null
+        }
+      },
+      "Asp": {
+        "schema_version": "1.0.0",
+        "source_id": "landfire-farsite-2016",
+        "source_version": "LF2016-fuels-and-canopy;LF2020-topography",
+        "layer": "Asp",
+        "url": "https://lfps.usgs.gov/arcgis/rest/services/Landfire_Topo/LF2020_Asp_CONUS/ImageServer/exportImage?f=image&bbox=387600%2C3770760%2C406290%2C3793170&bboxSR=32612&imageSR=32612&size=623%2C747&format=tiff&pixelType=S16&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+        "selection": {
+          "bounds": [
+            387600,
+            3770760,
+            406290,
+            3793170
+          ],
+          "epsg": 32612,
+          "resolution_m": 30
+        },
+        "subset_sha256": "8b58c85ae9be7e428e557e25ad99e5e66d536d819a7ee007342412e887ead3a9",
+        "transferred_bytes": 984351,
+        "whole_source_copied": false,
+        "license": "asset-specific-terms-and-institutional-use-review-pending",
+        "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+        "public_redistribution": "not-approved",
+        "metadata": {
+          "crs": "EPSG:32612",
+          "transform": [
+            30.0,
+            0.0,
+            387600.0,
+            0.0,
+            -30.0,
+            3793170.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            747,
+            623
+          ],
+          "nodata": null
+        }
+      },
+      "FBFM40": {
+        "schema_version": "1.0.0",
+        "source_id": "landfire-farsite-2016",
+        "source_version": "LF2016-fuels-and-canopy;LF2020-topography",
+        "layer": "FBFM40",
+        "url": "https://lfps.usgs.gov/arcgis/rest/services/Landfire_LF2016/LF2016_FBFM40_CONUS/ImageServer/exportImage?f=image&bbox=387600%2C3770760%2C406290%2C3793170&bboxSR=32612&imageSR=32612&size=623%2C747&format=tiff&pixelType=S16&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+        "selection": {
+          "bounds": [
+            387600,
+            3770760,
+            406290,
+            3793170
+          ],
+          "epsg": 32612,
+          "resolution_m": 30
+        },
+        "subset_sha256": "5301de568651f31c5d8ad383bead43b557f0de3704dfabff107daf7cb32a1970",
+        "transferred_bytes": 984351,
+        "whole_source_copied": false,
+        "license": "asset-specific-terms-and-institutional-use-review-pending",
+        "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+        "public_redistribution": "not-approved",
+        "metadata": {
+          "crs": "EPSG:32612",
+          "transform": [
+            30.0,
+            0.0,
+            387600.0,
+            0.0,
+            -30.0,
+            3793170.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            747,
+            623
+          ],
+          "nodata": null
+        }
+      },
+      "CC": {
+        "schema_version": "1.0.0",
+        "source_id": "landfire-farsite-2016",
+        "source_version": "LF2016-fuels-and-canopy;LF2020-topography",
+        "layer": "CC",
+        "url": "https://lfps.usgs.gov/arcgis/rest/services/Landfire_LF2016/LF2016_CC_CONUS/ImageServer/exportImage?f=image&bbox=387600%2C3770760%2C406290%2C3793170&bboxSR=32612&imageSR=32612&size=623%2C747&format=tiff&pixelType=S16&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+        "selection": {
+          "bounds": [
+            387600,
+            3770760,
+            406290,
+            3793170
+          ],
+          "epsg": 32612,
+          "resolution_m": 30
+        },
+        "subset_sha256": "f38bb059d72d9b1d28e5ebb621fe1941d3b4b27d570d6e97fae4446a321e0626",
+        "transferred_bytes": 984351,
+        "whole_source_copied": false,
+        "license": "asset-specific-terms-and-institutional-use-review-pending",
+        "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+        "public_redistribution": "not-approved",
+        "metadata": {
+          "crs": "EPSG:32612",
+          "transform": [
+            30.0,
+            0.0,
+            387600.0,
+            0.0,
+            -30.0,
+            3793170.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            747,
+            623
+          ],
+          "nodata": null
+        }
+      },
+      "CH": {
+        "schema_version": "1.0.0",
+        "source_id": "landfire-farsite-2016",
+        "source_version": "LF2016-fuels-and-canopy;LF2020-topography",
+        "layer": "CH",
+        "url": "https://lfps.usgs.gov/arcgis/rest/services/Landfire_LF2016/LF2016_CH_CONUS/ImageServer/exportImage?f=image&bbox=387600%2C3770760%2C406290%2C3793170&bboxSR=32612&imageSR=32612&size=623%2C747&format=tiff&pixelType=S16&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+        "selection": {
+          "bounds": [
+            387600,
+            3770760,
+            406290,
+            3793170
+          ],
+          "epsg": 32612,
+          "resolution_m": 30
+        },
+        "subset_sha256": "d4e413fe8b7af3743dbbae88b179494cd884ce0b1107e6de323789810ae43aee",
+        "transferred_bytes": 984351,
+        "whole_source_copied": false,
+        "license": "asset-specific-terms-and-institutional-use-review-pending",
+        "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+        "public_redistribution": "not-approved",
+        "metadata": {
+          "crs": "EPSG:32612",
+          "transform": [
+            30.0,
+            0.0,
+            387600.0,
+            0.0,
+            -30.0,
+            3793170.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            747,
+            623
+          ],
+          "nodata": null
+        }
+      },
+      "CBH": {
+        "schema_version": "1.0.0",
+        "source_id": "landfire-farsite-2016",
+        "source_version": "LF2016-fuels-and-canopy;LF2020-topography",
+        "layer": "CBH",
+        "url": "https://lfps.usgs.gov/arcgis/rest/services/Landfire_LF2016/LF2016_CBH_CONUS/ImageServer/exportImage?f=image&bbox=387600%2C3770760%2C406290%2C3793170&bboxSR=32612&imageSR=32612&size=623%2C747&format=tiff&pixelType=S16&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+        "selection": {
+          "bounds": [
+            387600,
+            3770760,
+            406290,
+            3793170
+          ],
+          "epsg": 32612,
+          "resolution_m": 30
+        },
+        "subset_sha256": "fb74abfb83128eef68ab7e5384c46f10d33b13798e4bf61fa927a36e36c94eca",
+        "transferred_bytes": 984351,
+        "whole_source_copied": false,
+        "license": "asset-specific-terms-and-institutional-use-review-pending",
+        "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+        "public_redistribution": "not-approved",
+        "metadata": {
+          "crs": "EPSG:32612",
+          "transform": [
+            30.0,
+            0.0,
+            387600.0,
+            0.0,
+            -30.0,
+            3793170.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            747,
+            623
+          ],
+          "nodata": null
+        }
+      },
+      "CBD": {
+        "schema_version": "1.0.0",
+        "source_id": "landfire-farsite-2016",
+        "source_version": "LF2016-fuels-and-canopy;LF2020-topography",
+        "layer": "CBD",
+        "url": "https://lfps.usgs.gov/arcgis/rest/services/Landfire_LF2016/LF2016_CBD_CONUS/ImageServer/exportImage?f=image&bbox=387600%2C3770760%2C406290%2C3793170&bboxSR=32612&imageSR=32612&size=623%2C747&format=tiff&pixelType=S16&interpolation=RSP_NearestNeighbor&adjustAspectRatio=false&renderingRule=%7B%22rasterFunction%22%3A+%22None%22%7D",
+        "selection": {
+          "bounds": [
+            387600,
+            3770760,
+            406290,
+            3793170
+          ],
+          "epsg": 32612,
+          "resolution_m": 30
+        },
+        "subset_sha256": "7268a7992c6d1099e4aba49ec5ebc8c086e7f43eff5bd7153795058659664964",
+        "transferred_bytes": 984351,
+        "whole_source_copied": false,
+        "license": "asset-specific-terms-and-institutional-use-review-pending",
+        "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+        "public_redistribution": "not-approved",
+        "metadata": {
+          "crs": "EPSG:32612",
+          "transform": [
+            30.0,
+            0.0,
+            387600.0,
+            0.0,
+            -30.0,
+            3793170.0,
+            0.0,
+            0.0,
+            1.0
+          ],
+          "shape": [
+            747,
+            623
+          ],
+          "nodata": null
+        }
+      }
+    },
+    "landscape_sha256": "5b0d3b6febcd58ff768580dfc254b890699f77ca2569014cca62276912f520ae",
+    "unit_assumptions": {
+      "Elev": "metres",
+      "SlpD": "degrees",
+      "Asp": "azimuth degrees",
+      "CH": "metres x10",
+      "CBH": "metres x10",
+      "CBD": "kg/m3 x100",
+      "review": "pending source-metadata validation before native hindcast"
+    },
+    "nodata_cells_by_layer": {
+      "Elev": 0,
+      "SlpD": 0,
+      "Asp": 0,
+      "FBFM40": 0,
+      "CC": 0,
+      "CH": 0,
+      "CBH": 0,
+      "CBD": 0
+    }
+  },
+  "first_observation_policy": "Evaluation/development initial-state assimilation only; not an independently known ignition. Future labels must remain outside model inputs.",
+  "local_staging_owner": "Burnament/farsite:results/historical-20261206/ (ignored local artifacts; not a remote storage endpoint)",
+  "reproduce": "FARSITE automation/prepare_historical.py and fetch_historical_landscape.py call the shared commons adapters; fresh destinations and source receipts are required.",
+  "missing": [
+    "Reviewed ignition/initial-state protocol and source calendar alignment",
+    "Validated subdaily meteorology and moisture assumptions",
+    "Vintage/publication cutoff and landscape unit review",
+    "Data rights and durable authorized artifact distribution",
+    "Held-out cohort and accepted native hindcasts"
+  ],
+  "public_redistribution": "not-approved"
+}

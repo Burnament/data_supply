@@ -98,3 +98,9 @@ pins each request; exact 206/Content-Range responses are required. The total tra
 budget is 16 MiB. A host ignoring ranges or changing object identity fails instead of
 downloading the object. The legacy single row group still requires scanning selected
 column chunks; future event-partitioned publication would reduce physical reads.
+
+## LANDFIRE bounded numeric windows
+
+`burnament_data.landfire.fetch_window(layer, bounds, epsg, resolution=30)` requests an aligned projected window of at most one million pixels from official image services, with a 16 MB response cap. Supported layers are FBFM40, CC, CH, CBH, CBD (LF2016) and Elev, SlpD, Asp (LF2020 terrain). Rendering is disabled so returned values are numeric classes, not map colors. Arrays, original GeoTIFF bytes and a source/subset receipt are returned; persistence is explicit and event-bounded. No email/job submission or national ZIP is needed.
+
+Treat the circa-2016 fuel vintage, actual publication cutoff and LF2020 terrain epoch separately. Availability does not approve historical use or data redistribution. [Official LANDFIRE landscape documentation](https://www.landfire.gov/fuel/landscape) and [image-service access](https://www.landfire.gov/data/lf_image_service) describe the source.

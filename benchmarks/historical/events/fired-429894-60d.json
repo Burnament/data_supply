@@ -1,0 +1,206 @@
+{
+  "schema_version": "1.0.0",
+  "event_id": "429894",
+  "status": "long-development-inputs-staged;not-approved",
+  "date_first_observed": "2020-08-15",
+  "date_last_observed": "2020-10-18",
+  "observed_duration_days": 65,
+  "reference_snapshots": 61,
+  "required_simulation_days": 60,
+  "simulation_end_date": "2020-10-14",
+  "domain_bounds_m": [
+    481200,
+    4352520,
+    571200,
+    4442520
+  ],
+  "measurement_epsg": 32610,
+  "domain_selection": "Fixed 90 km square centered on first observed state; no future reference used to enlarge domain. Boundary censoring remains checked.",
+  "source_ids": [
+    "fired-daily",
+    "gridmet",
+    "landfire-farsite-2016"
+  ],
+  "readiness": {
+    "schema_version": "1.0.0",
+    "model_id": "farsite",
+    "source_event_id": "429894",
+    "horizon_s": 5184000,
+    "status": "inputs-staged;native-not-run;runner-not-configured",
+    "dispatchable": false,
+    "job_preview_sha256": "1dd541921b13ae78ec6af94d815cdd0ce3cae2cc342720fb596ac94feb082eaf",
+    "case_sha256": "1d8d1c74e891ca84604e2fa16eaf575d734861a7ba128335b750d928e291d673",
+    "input_inventory_sha256": "2b1441b164ebe985c9759624c037525573e5a108254bb1d21c5c4d1beb0b71f9",
+    "domain_bounds_m": [
+      481200,
+      4352520,
+      571200,
+      4442520
+    ],
+    "resolution_m": 30,
+    "window_count_per_landscape_layer": 9,
+    "landscape_shape": [
+      3000,
+      3000
+    ],
+    "landscape_sha256": "ca150178e1aae5c5e058cc9ba5399bd055c5d002723e477ca05fcc4bb529c42a",
+    "reference_snapshots": 61,
+    "weather": {
+      "vs": {
+        "sha256": "f25adb219a3804e08dd7cbe273e7b9e590d24687f39960f284137d5acf33e82f",
+        "sizes": {
+          "day": 61,
+          "lat": 19,
+          "lon": 25
+        },
+        "requests": [
+          [
+            "2020-08-15",
+            "2020-09-14"
+          ],
+          [
+            "2020-09-15",
+            "2020-10-14"
+          ]
+        ]
+      },
+      "th": {
+        "sha256": "fa6b7c1b156b574b88b44aca32ac8f764aaa894c8f3f44b721759bc7f07d864f",
+        "sizes": {
+          "day": 61,
+          "lat": 19,
+          "lon": 25
+        },
+        "requests": [
+          [
+            "2020-08-15",
+            "2020-09-14"
+          ],
+          [
+            "2020-09-15",
+            "2020-10-14"
+          ]
+        ]
+      },
+      "tmmx": {
+        "sha256": "d6c3d2b29c7fa931afc7e73a48188c6816bc867ec603cff8bcb56c6b470c9b40",
+        "sizes": {
+          "day": 61,
+          "lat": 19,
+          "lon": 25
+        },
+        "requests": [
+          [
+            "2020-08-15",
+            "2020-09-14"
+          ],
+          [
+            "2020-09-15",
+            "2020-10-14"
+          ]
+        ]
+      },
+      "tmmn": {
+        "sha256": "7c8fe7ecc328e592f0e14c092adbc5072774df46a7b696484188db0a01803706",
+        "sizes": {
+          "day": 61,
+          "lat": 19,
+          "lon": 25
+        },
+        "requests": [
+          [
+            "2020-08-15",
+            "2020-09-14"
+          ],
+          [
+            "2020-09-15",
+            "2020-10-14"
+          ]
+        ]
+      },
+      "rmin": {
+        "sha256": "b1d2eaa99e866dce36c180a21f63762a84f7588e9944b5177c179a5857c844d9",
+        "sizes": {
+          "day": 61,
+          "lat": 19,
+          "lon": 25
+        },
+        "requests": [
+          [
+            "2020-08-15",
+            "2020-09-14"
+          ],
+          [
+            "2020-09-15",
+            "2020-10-14"
+          ]
+        ]
+      },
+      "rmax": {
+        "sha256": "28425145bd301748a41c8a2570fa37977735f3a59e9f984ddc2a278321ec0aa2",
+        "sizes": {
+          "day": 61,
+          "lat": 19,
+          "lon": 25
+        },
+        "requests": [
+          [
+            "2020-08-15",
+            "2020-09-14"
+          ],
+          [
+            "2020-09-15",
+            "2020-10-14"
+          ]
+        ]
+      },
+      "pr": {
+        "sha256": "d0dcf582abe22fb582740e118b2eed809f193f3bca2ffc9fd01190451b2df8ca",
+        "sizes": {
+          "day": 61,
+          "lat": 19,
+          "lon": 25
+        },
+        "requests": [
+          [
+            "2020-08-15",
+            "2020-09-14"
+          ],
+          [
+            "2020-09-15",
+            "2020-10-14"
+          ]
+        ]
+      },
+      "fm100": {
+        "sha256": "f48a6039a21f8f6d8d41f3785b3400372eed60c00e32e0e9e3caeed1c3d96b3c",
+        "sizes": {
+          "day": 61,
+          "lat": 19,
+          "lon": 25
+        },
+        "requests": [
+          [
+            "2020-08-15",
+            "2020-09-14"
+          ],
+          [
+            "2020-09-15",
+            "2020-10-14"
+          ]
+        ]
+      }
+    },
+    "rights_review": "pending",
+    "officially_rankable": false,
+    "observation_intervals_s": {
+      "historical": 86400,
+      "scaling": 600,
+      "speed": 600
+    }
+  },
+  "predictor_label_boundary": "Only the first observed state is assimilated into this development case. Future perimeters remain evaluation-only. No incident-name crosswalk or independent ignition asserted.",
+  "access": "Existing read-only FIRED mount; bounded OPeNDAP weather windows and numeric image-service tiles. No hosted data bundle or public redistribution approval.",
+  "reproduce": "Burnament/farsite:automation/prepare_historical.py, fetch_historical_landscape.py and prepare_hindcast.py; config/long-campaign.json",
+  "execution": "No60-day native run yet. JS2 runner registration/source publishing pending."
+}

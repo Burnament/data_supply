@@ -18,7 +18,7 @@ mkdocs build --strict
 The canonical catalog is packaged under `src/burnament_data/catalog/`. It includes
 the twelve-model requirements, source-pinned inventory and Fire VASE/FIRED source
 registrations. No source datasets are checked in or bulk-downloaded by these commands.
-See [streams](docs/streams.md), [model integration](docs/integration.md),
+See [benchmark workspaces](benchmarks/README.md), [streams](docs/streams.md), [model integration](docs/integration.md),
 [required data](docs/requirements.md) and [source status](docs/sources.md).
 
 Existing `firebench` contract tools and the ELMFIRE importer are preserved as inherited

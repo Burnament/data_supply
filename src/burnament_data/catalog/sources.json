@@ -81,6 +81,29 @@
       "license": "provider-copyright-waiver",
       "citation": "Abatzoglou (2013), International Journal of Climatology 33:121\u2013131. https://doi.org/10.1002/joc.3413",
       "notes": "Daily climate context, not subdaily winds or 3D atmospheric boundaries. Nominal day uses Mountain Standard Time. No annual NetCDF download fallback."
+    },
+    {
+      "id": "landfire-farsite-2016",
+      "role": "model-input",
+      "format": "numeric-geotiff",
+      "adapter": "landfire",
+      "endpoint": "https://lfps.usgs.gov/arcgis/rest/services",
+      "layers": {
+        "FBFM40": "Landfire_LF2016/LF2016_FBFM40_CONUS",
+        "CC": "Landfire_LF2016/LF2016_CC_CONUS",
+        "CH": "Landfire_LF2016/LF2016_CH_CONUS",
+        "CBH": "Landfire_LF2016/LF2016_CBH_CONUS",
+        "CBD": "Landfire_LF2016/LF2016_CBD_CONUS",
+        "Elev": "Landfire_Topo/LF2020_Elev_CONUS",
+        "SlpD": "Landfire_Topo/LF2020_SlpD_CONUS",
+        "Asp": "Landfire_Topo/LF2020_Asp_CONUS"
+      },
+      "status": "bounded-eight-layer-window-verified;rights-and-vintage-review-pending",
+      "version": "LF2016-fuels-and-canopy;LF2020-topography",
+      "source": "https://www.landfire.gov/data/lf2016",
+      "license": "asset-specific-terms-and-institutional-use-review-pending",
+      "citation": "LANDFIRE LF2016 Remap fuel/canopy and LF2020 topography; retain exact service/layer and subset receipt.",
+      "notes": "Numeric exportImage with rendering disabled and nearest-neighbor sampling. Fuel vintage is circa 2016; release availability and terrain vintage require historical-cutoff review. No bulk download or styled image used."
     }
   ]
 }
